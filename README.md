@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> ## 📦 This repository is archived
+>
+> The Spring Cloud extension has moved into **Axoniq Framework** and is no longer maintained here.
+> Please use the new location for the latest releases, issues and pull requests:
+>
+> - 💻 **Source code:** [`axoniq-springcloud` module in Axoniq Framework](https://github.com/AxonIQ/axoniq-framework/tree/main/connector/axoniq-springcloud)
+> - 📚 **Documentation:** - for [commands](https://docs.axoniq.io/axon-framework-reference/5.4/commands/infrastructure/#SpringCloudCommandBusConnector) and for [queries](https://docs.axoniq.io/axon-framework-reference/5.4/queries/infrastructure/#SpringCloudQueryBusConnector)
+
 Axon Framework - Spring Cloud Extension - GiftCard Sample
 =========================================================
 
